@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:latte_shop_app/app/mobile_app_frame.dart';
 import 'package:latte_shop_app/core/styles/app_theme.dart';
-import 'package:latte_shop_app/features/order/view/screens/drink_selection_screen.dart';
+import 'package:latte_shop_app/features/splash/views/screens/splash_screen.dart';
 
 class LatteShopApp extends StatelessWidget {
   const LatteShopApp({super.key});
@@ -15,7 +15,7 @@ class LatteShopApp extends StatelessWidget {
       builder: (context, child) {
         return MobileAppFrame(child: child ?? const SizedBox.shrink());
       },
-      home: const DrinkSelectionScreen(),
+      home: const SplashScreen(),
     );
   }
 }
