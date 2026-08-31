@@ -59,9 +59,9 @@ final class VanillaLatte extends Drink {
               'Our classic latte lifted with a mellow vanilla syrup that melts into the milk. Sweet without being heavy, with a soft aroma that stays on the finish. A comfort cup if you like dessert notes in your coffee.',
           assetPath: AssetsHelper.vanillaLatte,
           sizePrices: const [
-            SmallSizePrice(price: 4.5),
             MediumSizePrice(price: 5.25),
             LargeSizePrice(price: 6),
+            ExtraLargeSizePrice(price: 7),
           ],
         );
 }

@@ -42,3 +42,12 @@ final class LargeSizePrice extends SizePrice {
           scaleFactor: 1.15,
         );
 }
+
+final class ExtraLargeSizePrice extends SizePrice {
+  const ExtraLargeSizePrice({
+    required super.price,
+  }) : super(
+          size: SizeEnum.extraLarge,
+          scaleFactor: 1.3,
+        );
+}

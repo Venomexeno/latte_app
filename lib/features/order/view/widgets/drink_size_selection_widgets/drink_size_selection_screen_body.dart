@@ -42,7 +42,7 @@ class DrinkSizeSelectionScreenBody extends StatelessWidget {
             ],
           ),
         ),
-        DrinkSizeHeroImage(formValues: formValues),
+        IgnorePointer(child: DrinkSizeHeroImage(formValues: formValues)),
       ],
     );
   }
