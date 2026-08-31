@@ -12,4 +12,5 @@ abstract final class AppColors {
   static const Color scaffold = Color(0xFFF4E8DC);
   static const Color title = Color(0xFF2B211C);
   static const Color price = Color(0xFF6D4C41);
+  static const Color divider = Color(0xFFE0E0E0);
 }

@@ -14,18 +14,25 @@ class OrderLineItems extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Column(
+      spacing: 10,
       children: [
         _Line(
           name: '${order.drink.name} (${order.sizePrice.size.name})',
           price: order.sizePrice.price,
         ),
-        if (order.donut != null) ...[
-          const SizedBox(height: 10),
+        if (order.donut != null)
           _Line(
             name: order.donut!.name,
             price: order.donut!.price,
           ),
-        ],
+         Divider(
+          height: 1,
+          color: AppColors.mocha.withValues(alpha: 0.2),
+        ),
+        _Line(
+          name: 'Total',
+          price: order.totalPrice,
+        ),
       ],
     );
   }
